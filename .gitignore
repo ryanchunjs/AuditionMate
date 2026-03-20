@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# API keys
+.env
+
+# Audio files
+data/recordings/*.mp3
+data/recordings/*.wav
+
+# Generated outputs
+outputs/
+
+# VS Code
+.vscode/
